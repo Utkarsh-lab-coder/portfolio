@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utkarsh footwear portfolio</title>
+<meta name="claude:search" content="A footwear designer's portfolio page. It shows screen print, water-base screen and TPU plate artwork boards made for production shoes, and eight layered shoe renders with build videos. White page with bold black type, yellow accents and large shoe images; click any board or shoe to see it larger or watch its build reel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f2f0);--soft:light-dark(#5c5c5c,#b5b5b0);--line:light-dark(#e6e4df,#2c2c2a);--card:light-dark(#f4f3ef,#1c1c1b);--yel:#f2c200;--yink:#141414;--grn:light-dark(#0f5c45,#5fc9a4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,Segoe UI,Arial,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Inter,system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6vw,64px);font-weight:800;letter-spacing:-1.5px}
+h2{font-size:clamp(32px,4.2vw,48px);font-weight:800;letter-spacing:-1px}
+h3{font-size:21px;font-weight:700}
+p{margin:0}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav b{font-family:Archivo,sans-serif;font-size:20px;font-weight:800;margin-right:auto}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 2px}
+nav a:hover,nav a:focus-visible{text-decoration:underline;text-underline-offset:5px}
+nav a.cta{background:var(--yel);color:var(--yink);padding:9px 16px;border-radius:24px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .intro{display:grid;gap:18px}
+.hero .lede{font-size:18px;color:var(--soft);max-width:34em}
+.facts{display:flex;flex-wrap:wrap;gap:10px}
+.facts span{border:1.5px solid var(--ink);border-radius:24px;padding:6px 14px;font-size:14px;font-weight:600}
+.mosaic{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:1.45}
+.mosaic button{border:0;padding:0;border-radius:14px;overflow:hidden;background:#e9e9ec;cursor:pointer}
+.mosaic button:first-child{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.mosaic button:hover img{transform:scale(1.04)}
+@media(prefers-reduced-motion:reduce){.mosaic img{transition:none}}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+
+/* section heads */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:32px}
+.head p{color:var(--soft);font-size:17px}
+@media(max-width:820px){.head{grid-template-columns:minmax(0,1fr)}}
+
+/* print */
+.print{background:var(--yel);color:var(--yink)}
+.print .head p{color:#3a3208}
+.kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:28px}
+.kinds div{background:#141414;color:#fff;border-radius:14px;padding:16px 18px}
+.kinds b{display:block;font-family:Archivo,sans-serif;font-size:34px;line-height:1;color:var(--yel)}
+.kinds span{font-size:15px}
+@media(max-width:600px){.kinds{grid-template-columns:minmax(0,1fr)}}
+.boards{display:grid;gap:22px}
+.board{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:0;background:#fff;color:#141414;border-radius:16px;overflow:hidden}
+.board button{border:0;padding:0;background:#fff;cursor:zoom-in}
+.board img{width:100%;height:auto}
+.board .meta{padding:20px;border-left:1px solid #ece7d0;display:grid;align-content:start;gap:10px}
+.board .meta small{font-size:13px;font-weight:600;color:#6b5d10}
+.board dl{margin:6px 0 0;display:grid;gap:8px;font-size:15px}
+.board dt{font-size:13px;color:#6f6f6f}
+.board dd{margin:0;font-weight:600}
+@media(max-width:820px){.board{grid-template-columns:minmax(0,1fr)}.board .meta{border-left:0;border-top:1px solid #ece7d0}}
+
+/* renders */
+.process{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:34px}
+.process div{border-top:3px solid var(--ink);padding-top:12px}
+.process b{font-family:Archivo,sans-serif;font-size:18px}
+.process p{color:var(--soft);font-size:15px;margin-top:4px}
+@media(max-width:700px){.process{grid-template-columns:minmax(0,1fr)}}
+.group{margin:8px 0 18px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.group h3{font-size:24px}
+.group span{color:var(--soft);font-size:15px}
+.shoes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px;margin-bottom:40px}
+.shoe{background:var(--card);border-radius:16px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.shoe .pic{position:relative;border:0;padding:0;cursor:pointer;background:#e9e9ec}
+.shoe .pic img{width:100%;aspect-ratio:1.55;object-fit:cover}
+.shoe .play{position:absolute;left:14px;bottom:14px;background:#141414;color:#fff;font-weight:600;font-size:14px;border-radius:22px;padding:8px 14px 8px 12px;display:flex;align-items:center;gap:8px}
+.shoe .play svg{width:14px;height:14px;fill:var(--yel)}
+.shoe .txt{padding:16px 18px 18px;display:grid;gap:8px;align-content:start}
+.shoe .row{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.shoe .row h3{margin-right:auto}
+.shoe .nums{font-size:14px;font-weight:600;color:var(--grn)}
+.shoe p{font-size:15px;color:var(--soft)}
+.shoes.two{grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr))}
+.note{font-size:14px;color:var(--soft);max-width:60em}
+
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tools div{border:1.5px solid var(--line);border-radius:16px;padding:20px}
+.tools p{color:var(--soft);font-size:15px;margin-top:8px}
+@media(max-width:820px){.tools{grid-template-columns:minmax(0,1fr)}}
+
+/* about / contact */
+.about{background:#141414;color:#f4f4f0}
+.about .grid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.about img{width:clamp(120px,18vw,200px);aspect-ratio:1;object-fit:cover;object-position:50% 18%;border-radius:50%;border:4px solid var(--yel)}
+.about p{color:#cfcfca;font-size:17px;max-width:44em;margin-top:12px}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.contact a,.contact span{background:#232322;border:1px solid #3a3a38;border-radius:24px;padding:10px 16px;font-size:15px;text-decoration:none;color:#fff}
+.contact a{background:var(--yel);color:#141414;font-weight:600;border-color:var(--yel)}
+@media(max-width:600px){.about .grid{grid-template-columns:minmax(0,1fr)}}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+
+/* viewer */
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1500px);max-height:94vh}
+dialog::backdrop{background:rgba(10,10,10,.86)}
+dialog .box{position:relative;display:grid;place-items:center}
+dialog img{max-height:90vh;width:auto;border-radius:10px;background:#fff}
+dialog video{height:min(86vh,150vw);aspect-ratio:9/16;width:auto;border-radius:12px;background:#000}
+@media(max-width:600px){nav{position:static}}
+dialog .x{position:absolute;top:-6px;right:-6px;width:44px;height:44px;border-radius:50%;border:0;background:var(--yel);color:#141414;font-size:22px;font-weight:700;cursor:pointer}
+dialog .cap{color:#fff;font-size:15px;margin-top:10px;text-align:center}
+button:focus-visible,a:focus-visible{outline:3px solid var(--grn);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Utkarsh</b>
+  <a href="#print">Print &amp; die artwork</a>
+  <a href="#renders">Shoe renders</a>
+  <a href="#tools">Tools</a>
+  <a class="cta" href="#about">Contact</a>
+</div></nav>
+
+<header class="band"><div class="wrap hero">
+  <div class="intro">
+    <h1>Footwear designer who takes shoes from artwork to production</h1>
+    <p class="lede">Screen print, water-base and TPU plate artwork for production shoes, plus fully layered shoe renders built in my own software. B.Des from FDDI Jodhpur, with 4+ years at Redtape and KNS Shoetech.</p>
+    <div class="facts"><span>5 production print styles</span><span>8 layered shoe renders</span><span>3 tools built</span></div>
+  </div>
+  <div class="mosaic" id="mosaic"></div>
+</div></header>
+
+<section class="band print" id="print"><div class="wrap">
+  <div class="head">
+    <h2>Printing and die artwork</h2>
+    <p>Artwork I made at KNS Shoetech for production running shoes, each board shown with a photo of the printed shoe. Every board has the main artwork and the separated screen frames or plate layout. Click a board to see it full size.</p>
+  </div>
+  <div class="kinds">
+    <div><b>3</b><span>screen print styles, up to 10 frames each</span></div>
+    <div><b>1</b><span>water-base screen print, frames 1–6</span></div>
+    <div><b>1</b><span>TPU plate with 0.5 mm cavities</span></div>
+  </div>
+  <div class="boards" id="boards"></div>
+</div></section>
+
+<section class="band" id="renders"><div class="wrap">
+  <div class="head">
+    <h2>Layered shoe renders</h2>
+    <p>Eight shoes rebuilt as editable, designer-style Photoshop files with Unclouded Render, the rendering tool I built. Each one is posted on LinkedIn with a reel of the PSD building part by part. Click a shoe to watch its reel.</p>
+  </div>
+  <div class="process">
+    <div><b>Trace the parts</b><p>Each panel, lace, eyelet and sole part is traced as its own clean outline.</p></div>
+    <div><b>Base colours</b><p>Every part gets one editable colour, so a new colourway is a few colour changes.</p></div>
+    <div><b>Full render in Photoshop</b><p>Shading, light, texture, gloss and stitches land on separate layers, one folder per part.</p></div>
+  </div>
+  <div class="group"><h3>Shaadi Street collection</h3><span>wedding-season sneakers, with more colourways in progress</span></div>
+  <div class="shoes two" id="shaadi"></div>
+  <div class="group"><h3>Sports and casual</h3><span>golf, cricket, football, trail and everyday sneakers</span></div>
+  <div class="shoes" id="sports"></div>
+  <p class="note">Each render starts from a reference image of the shoe, some of them AI-generated concepts, traced part by part in Unclouded Render. Part and layer counts come from each PSD.</p>
+</div></section>
+
+<section class="band" id="tools" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>Tools I built for the workflow</h2><p>Software I developed alongside my design work to cut manual steps between design and print.</p></div>
+  <div class="tools">
+    <div><h3>Unclouded Render</h3><p>Turns a traced shoe into a fully layered Photoshop render: recolourable parts, separate shading and light, stitches as vector lines.</p></div>
+    <div><h3>Unclouded RIP</h3><p>Prints screen-printing film positives in-house on an inkjet printer, so positives no longer go out to a vendor.</p></div>
+    <div><h3>SpotSep</h3><p>Colour separation for screen printing: splits artwork into spot-colour screens, ready for film positives.</p></div>
+  </div>
+</div></section>
+
+<section class="band about" id="about"><div class="wrap grid">
+  <img src="assets/photo.jpg" alt="Utkarsh">
+  <div>
+    <h2>Utkarsh</h2>
+    <p>Footwear designer and sample developer. Currently Assistant Manager, Commercialization and Graphic Designer at KNS Shoetech, Sonipat; before that graphic designer and sample developer at Redtape, Kanpur. 2D/3D shoe CAD, die-mould and print artwork, film positives, tech packs and SOPs from cutting to boxing.</p>
+    <div class="contact">
+      <a href="https://www.linkedin.com/in/utkarsh-954250199">LinkedIn: linkedin.com/in/utkarsh-954250199</a>
+      <span>Email: utkarshkc06@gmail.com</span>
+      <span>Sonipat, Haryana · open to Delhi NCR</span>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Utkarsh · footwear portfolio, December 2026</div></footer>
+
+<dialog id="view"><div class="box"><button class="x" id="close" aria-label="Close">×</button><div id="slot"></div><div class="cap" id="cap"></div></div></dialog>
+
+<script>
+{
+const boards=[
+  {f:'board1',style:'DS-617 · JAMES-7',kind:'Screen print',screens:'10 frames, some with gradation',shown:'Main artwork, DXF and frames 1–10'},
+  {f:'board2',style:'DS-561 · RT-70-7',kind:'TPU plate',screens:'0.5 mm cavities; pinching areas and plane marked by colour',shown:'Main plate artwork'},
+  {f:'board3',style:'DS-607 · JAMES-7',kind:'Screen print',screens:'3 frames each side; frame 3 only for colour',shown:'Each side: main artwork, then frames 1–3'},
+  {f:'board4',style:'DS-618 · JAMES-7',kind:'Water-base screen print',screens:'Frames 1–6',shown:'Main artwork and every frame'},
+  {f:'board5',style:'DS-607 · JAMES-7',kind:'Screen print, new frames',screens:'Pink, blue, green and white screens',shown:'Each side: main artwork, then its own frames'}
+];
+const shoes=[
+  {k:'baraat',g:'shaadi',n:'Baraat Runner',p:49,l:372,d:'Ivory leather and perforated nubuck, a gold paisley quarter inspired by zardozi, antique-gold heel tab and eyelets, gum outsole.'},
+  {k:'sangeet',g:'shaadi',n:'Sangeet Court',p:40,l:304,d:'Emerald velour upper with gold piping on the collar and eyestay, antique-gold eyelet, cream cupsole on a gum outsole.'},
+  {k:'samurai',g:'sports',n:'Samurai sneaker',p:64,l:486,d:'Red lacquer panels with gold trims, a mon crest on the side, wave print on the tongue, cleated outsole.'},
+  {k:'cricket',g:'sports',n:'Cricket spikes',p:58,l:436,d:'Metal spikes on TPU bases, leather panels with graded TPU overlays, strap closure and print layers.'},
+  {k:'football',g:'sports',n:'Football boot',p:51,l:397,d:'Leather vamp with five rib panels, TPU heel cage, yellow and silver flashes, studs as separate parts.'},
+  {k:'golf',g:'sports',n:'Golf shoe',p:33,l:249,d:'Charcoal suede upper with tan leather overlays, padded collar, white midsole on a spiked outsole.'},
+  {k:'trail',g:'sports',n:'Mudline Trail',p:18,l:144,d:'Ripstop upper with a rubber mudguard, quick-lace toggle, foam midsole and deep-lug outsole.'},
+  {k:'laceup',g:'sports',n:'Lace-up sneaker',p:21,l:179,d:'Suede vamp and quarter with nubuck accents, mesh panels, padded collar and a white foam sole.'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const playIcon='<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>';
+
+$('mosaic').innerHTML=['baraat','sangeet','samurai'].map(k=>{const s=shoes.find(x=>x.k===k);return `<button data-reel="${k}" aria-label="Watch the ${esc(s.n)} reel"><img src="assets/renders/${k}-hero.jpg" alt="${esc(s.n)} render"></button>`}).join('');
+
+$('boards').innerHTML=boards.map(b=>`<article class="board">
+  <button data-img="${b.f}" aria-label="Open ${esc(b.style)} board full size"><img src="assets/print/${b.f}.jpg" alt="${esc(b.kind)} artwork board for ${esc(b.style)}" loading="lazy"></button>
+  <div class="meta"><small>${esc(b.kind)}</small><h3>${esc(b.style)}</h3>
+  <dl><div><dt>Screens</dt><dd>${esc(b.screens)}</dd></div><div><dt>Shown</dt><dd>${esc(b.shown)}</dd></div></dl></div>
+</article>`).join('');
+
+const card=s=>`<article class="shoe">
+  <button class="pic" data-reel="${s.k}" aria-label="Watch the ${esc(s.n)} reel"><img src="assets/renders/${s.k}-hero.jpg" alt="${esc(s.n)} render" loading="lazy"><span class="play">${playIcon}Watch the build</span></button>
+  <div class="txt"><div class="row"><h3>${esc(s.n)}</h3><span class="nums">${s.p} parts · ${s.l} layers</span></div><p>${esc(s.d)}</p></div>
+</article>`;
+$('shaadi').innerHTML=shoes.filter(s=>s.g==='shaadi').map(card).join('');
+$('sports').innerHTML=shoes.filter(s=>s.g==='sports').map(card).join('');
+
+const dlg=$('view'),slot=$('slot'),cap=$('cap');
+function openView(html,text){slot.innerHTML=html;cap.textContent=text;if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');}
+function closeView(){const v=slot.querySelector('video');if(v)v.pause();slot.innerHTML='';if(dlg.close)dlg.close();else dlg.removeAttribute('open');}
+document.addEventListener('click',e=>{
+  const r=e.target.closest('[data-reel]'),i=e.target.closest('[data-img]');
+  if(r){const s=shoes.find(x=>x.k===r.dataset.reel);openView(`<video src="assets/reels/${s.k}.mp4" controls playsinline autoplay></video>`,`${s.n}: the PSD building in Photoshop`);}
+  else if(i){const b=boards.find(x=>x.f===i.dataset.img);openView(`<img src="assets/print/${b.f}.jpg" alt="${esc(b.style)} board">`,`${b.style} · ${b.kind}`);}
+});
+$('close').addEventListener('click',closeView);
+dlg.addEventListener('click',e=>{if(e.target===dlg)closeView();});
+dlg.addEventListener('cancel',()=>{const v=slot.querySelector('video');if(v)v.pause();});
+}
+</script>
+</body>
+</html>
